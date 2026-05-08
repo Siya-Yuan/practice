@@ -1,2 +1,2 @@
 # practice
-something simple to learn the fundamentals
+something fun to learn the fundamentals
