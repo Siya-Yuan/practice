@@ -1,0 +1,11 @@
+CREATE TABLE Games (
+  game_id SERIAL PRIMARY KEY, --id for internal db
+  steam_app_id INTEGER UNIQUE NOT NULL, --steam id
+  game_name TEXT whatNOT NULL,
+  original_price INTEGER,
+  discounted_price INTEGER,
+  discount_price INTEGER
+  scraped_at TIMESTAMP DEFAULT NOW()
+
+)
+
